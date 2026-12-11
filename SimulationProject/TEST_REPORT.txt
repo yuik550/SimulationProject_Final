@@ -1,0 +1,31 @@
+TEST REPORT — MODELING AND SIMULATION PROJECT
+================================================
+
+Result: 11 automated tests passed.
+
+Command:
+    python -m unittest -v test_simulation
+
+Coverage:
+- Random digit assignment and lookup boundaries.
+- Probability validation, including invalid totals and negative values.
+- Single-server queue hand calculation.
+- Able-Baker first arrival generated from the interarrival distribution.
+- Multi-server allocation and customer service totals.
+- Inventory Lab 4 defaults and periodic review trigger.
+- Inventory fixed order quantity and lead-time arrival timing.
+- Inventory lead-time input validation.
+- Newspaper seller day-profit calculations for excess and leftover demand.
+- Event scheduling cumulative S, N and F statistics.
+- Random-seed reproducibility.
+
+Additional checks:
+- Python compilation passed for main.py, simulation.py and test_simulation.py.
+- Smoke simulations ran for all five models and returned simulation rows,
+  distribution tables and performance measures.
+
+Limitations:
+- Tkinter GUI was not visually exercised on the user's Windows desktop in this environment.
+- The lab handout does not specify inventory holding/shortage/ordering cost rates;
+  these optional fields default to zero.
+- The original team document is preserved; add the remaining team members before submission.

@@ -1,0 +1,1 @@
+@echo off\ncd /d "%~dp0"\npython -m unittest -v test_simulation\npause\n

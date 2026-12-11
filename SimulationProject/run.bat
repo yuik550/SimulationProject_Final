@@ -1,0 +1,1 @@
+@echo off\ncd /d "%~dp0"\npython main.py\nif errorlevel 1 pause\n
